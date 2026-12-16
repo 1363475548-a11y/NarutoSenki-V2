@@ -7,18 +7,18 @@
 			<p type="attackValue">620</p>
 			<p type="attackRangeX">185</p>
 			<p type="attackRangeY">95</p>
-			<p type="coldDown">0</p>
+			<p type="cd">0</p>
 		</data>
 		<frame>
-			<f>AyLigerShockwave_01.png</f>
-			<f>AyLigerShockwave_02.png</f>
+			<f>AyLigerShockwave_01</f>
+			<f>AyLigerShockwave_02</f>
 			<e type="setAttackBox">f_hit</e>
-			<f>AyLigerShockwave_03.png</f>
+			<f>AyLigerShockwave_03</f>
 			<e type="setAttackBox">f_hit</e>
-			<f>AyLigerShockwave_04.png</f>
-			<f>AyLigerShockwave_05.png</f>
+			<f>AyLigerShockwave_04</f>
+			<f>AyLigerShockwave_05</f>
 			<e type="setAttackBox">f_hit</e>
-			<f>AyLigerShockwave_06.png</f>
+			<f>AyLigerShockwave_06</f>
 		</frame>
 	</action>
 

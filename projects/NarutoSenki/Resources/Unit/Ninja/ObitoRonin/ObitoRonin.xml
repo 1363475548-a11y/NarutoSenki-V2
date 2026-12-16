@@ -7,62 +7,62 @@
 			<p type="attackValue">5200</p>
 			<p type="attackRangeX">51</p>
 			<p type="attackRangeY">260</p>
-			<p type="coldDown">224</p>
+			<p type="cd">224</p>
 		</data>
 		<frame>
-			<f>ObitoRonin_Idle_01.png</f>
-			<f>ObitoRonin_Idle_02.png</f>
-			<f>ObitoRonin_Idle_03.png</f>
-			<f>ObitoRonin_Idle_04.png</f>
+			<f>ObitoRonin_Idle_01</f>
+			<f>ObitoRonin_Idle_02</f>
+			<f>ObitoRonin_Idle_03</f>
+			<f>ObitoRonin_Idle_04</f>
 		</frame>
 	</action>
 
 	<action name="Walk">
 		<frame>
-			<f>ObitoRonin_Walk_01.png</f>
-			<f>ObitoRonin_Walk_02.png</f>
-			<f>ObitoRonin_Walk_03.png</f>
-			<f>ObitoRonin_Walk_04.png</f>
-			<f>ObitoRonin_Walk_05.png</f>
-			<f>ObitoRonin_Walk_06.png</f>
+			<f>ObitoRonin_Walk_01</f>
+			<f>ObitoRonin_Walk_02</f>
+			<f>ObitoRonin_Walk_03</f>
+			<f>ObitoRonin_Walk_04</f>
+			<f>ObitoRonin_Walk_05</f>
+			<f>ObitoRonin_Walk_06</f>
 		</frame>
 	</action>
 
 	<action name="Hurt">
 		<frame>
 			<e type="setSound">Audio/ObitoRonin/hurt_1.ogg</e>
-			<f>ObitoRonin_Hurt_01.png</f>
-			<f>ObitoRonin_Hurt_02.png</f>
+			<f>ObitoRonin_Hurt_01</f>
+			<f>ObitoRonin_Hurt_02</f>
 		</frame>
 	</action>
 
 	<action name="AirHurt">
 		<frame>
-			<f>ObitoRonin_AirHurt_01.png</f>
+			<f>ObitoRonin_AirHurt_01</f>
 		</frame>
 	</action>
 
 	<action name="KnockDown">
 		<frame>
-			<f>ObitoRonin_KnockDown_01.png</f>
+			<f>ObitoRonin_KnockDown_01</f>
 			<e type="setDelay">12</e>
-			<f>ObitoRonin_KnockDown_02.png</f>
+			<f>ObitoRonin_KnockDown_02</f>
 			<e type="setDelay">28</e>
 		</frame>
 	</action>
 
 	<action name="Float">
 		<frame>
-			<f>ObitoRonin_Float_01.png</f>
+			<f>ObitoRonin_Float_01</f>
 		</frame>
 	</action>
 
 	<action name="Dead">
 		<frame>
 			<e type="setSound">Audio/ObitoRonin/dead_1.ogg</e>
-			<f>ObitoRonin_Dead_01.png</f>
-			<f>ObitoRonin_Dead_02.png</f>
-			<f>ObitoRonin_Dead_03.png</f>
+			<f>ObitoRonin_Dead_01</f>
+			<f>ObitoRonin_Dead_02</f>
+			<f>ObitoRonin_Dead_03</f>
 		</frame>
 	</action>
 
@@ -72,40 +72,40 @@
 			<p type="attackValue">135</p>
 			<p type="attackRangeX">68</p>
 			<p type="attackRangeY">48</p>
-			<p type="coldDown">0</p>
+			<p type="cd">0</p>
 		</data>
 		<frame>
 			<e type="setSound">Audio/ObitoRonin/nAttack_1.ogg</e>
-			<f>ObitoRonin_nAttack_01.png</f>
+			<f>ObitoRonin_nAttack_01</f>
 			<e type="setMove">10</e>
-			<f>ObitoRonin_nAttack_02.png</f>
+			<f>ObitoRonin_nAttack_02</f>
 			<e type="setAttackBox">n_hit</e>
-			<f>ObitoRonin_nAttack_03.png</f>
+			<f>ObitoRonin_nAttack_03</f>
 			<e type="setMove">12</e>
 			<e type="setSound">Audio/ObitoRonin/nAttack_2.ogg</e>
-			<f>ObitoRonin_nAttack_04.png</f>
+			<f>ObitoRonin_nAttack_04</f>
 			<e type="setAttackBox">n_hit</e>
-			<f>ObitoRonin_nAttack_05.png</f>
+			<f>ObitoRonin_nAttack_05</f>
 			<e type="setMove">14</e>
 			<e type="setSound">Audio/ObitoRonin/nAttack_3.ogg</e>
-			<f>ObitoRonin_nAttack_06.png</f>
+			<f>ObitoRonin_nAttack_06</f>
 			<e type="setAttackBox">l_hit</e>
-			<f>ObitoRonin_nAttack_07.png</f>
+			<f>ObitoRonin_nAttack_07</f>
 			<e type="setMove">12</e>
 			<e type="setSound">Audio/ObitoRonin/nAttack_4.ogg</e>
-			<f>ObitoRonin_nAttack_08.png</f>
+			<f>ObitoRonin_nAttack_08</f>
 			<e type="setAttackBox">l_hit</e>
-			<f>ObitoRonin_nAttack_09.png</f>
-			<f>ObitoRonin_nAttack_10.png</f>
+			<f>ObitoRonin_nAttack_09</f>
+			<f>ObitoRonin_nAttack_10</f>
 			<e type="setSound">Audio/ObitoRonin/flame_array.ogg</e>
-			<f>ObitoRonin_nAttack_11.png</f>
+			<f>ObitoRonin_nAttack_11</f>
 			<e type="setMon">ObitoFlameArray</e>
-			<f>ObitoRonin_nAttack_12.png</f>
+			<f>ObitoRonin_nAttack_12</f>
 			<e type="setMove">16</e>
 			<e type="setSound">Audio/ObitoRonin/nAttack_7.ogg</e>
-			<f>ObitoRonin_nAttack_13.png</f>
+			<f>ObitoRonin_nAttack_13</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoRonin_nAttack_14.png</f>
+			<f>ObitoRonin_nAttack_14</f>
 		</frame>
 	</action>
 
@@ -115,28 +115,27 @@
 			<p type="attackValue">420</p>
 			<p type="attackRangeX">92</p>
 			<p type="attackRangeY">56</p>
-			<p type="coldDown">4</p>
+			<p type="cd">4</p>
 		</data>
 		<frame>
 			<e type="setCommand">setInvincible</e>
 			<e type="setShadow">1</e>
 			<e type="setSound">Audio/ObitoRonin/skill01_blink.ogg</e>
-			<e type="setSkillEffect">skill01</e>
-			<f>ObitoRonin_Skill01_01.png</f>
+			<f>ObitoRonin_Skill01_01</f>
 			<e type="setDelay">-1</e>
-			<f>ObitoRonin_Skill01_02.png</f>
-			<f>ObitoRonin_Skill01_03.png</f>
-			<f>ObitoRonin_Skill01_04.png</f>
-			<f>ObitoRonin_Skill01_05.png</f>
+			<f>ObitoRonin_Skill01_02</f>
+			<f>ObitoRonin_Skill01_03</f>
+			<f>ObitoRonin_Skill01_04</f>
+			<f>ObitoRonin_Skill01_05</f>
 			<e type="setSound">Audio/ObitoRonin/skill01_jcut.ogg</e>
-			<f>ObitoRonin_Skill01_06.png</f>
+			<f>ObitoRonin_Skill01_06</f>
 			<e type="setMon">ObitoJudgementCut</e>
-			<f>ObitoRonin_Skill01_07.png</f>
+			<f>ObitoRonin_Skill01_07</f>
 			<e type="setAttackBox">c_hit</e>
 			<e type="setBuff">18</e>
-			<f>ObitoRonin_Skill01_08.png</f>
-			<f>ObitoRonin_Skill01_09.png</f>
-			<f>ObitoRonin_Skill01_10.png</f>
+			<f>ObitoRonin_Skill01_08</f>
+			<f>ObitoRonin_Skill01_09</f>
+			<f>ObitoRonin_Skill01_10</f>
 		</frame>
 	</action>
 
@@ -146,29 +145,29 @@
 			<p type="attackValue">540</p>
 			<p type="attackRangeX">110</p>
 			<p type="attackRangeY">60</p>
-			<p type="coldDown">9</p>
+			<p type="cd">9</p>
 		</data>
 		<frame>
 			<e type="setCommand">setInvincible</e>
 			<e type="setSound">Audio/ObitoRonin/skill02_parry.ogg</e>
-			<f>ObitoRonin_Skill02_01.png</f>
+			<f>ObitoRonin_Skill02_01</f>
 			<e type="setDelay">2</e>
 			<e type="setSound">Audio/ObitoRonin/skill02_clang.ogg</e>
-			<f>ObitoRonin_Skill02_02.png</f>
+			<f>ObitoRonin_Skill02_02</f>
 			<e type="setMon">ObitoKamuiVortex</e>
-			<f>ObitoRonin_Skill02_03.png</f>
+			<f>ObitoRonin_Skill02_03</f>
 			<e type="setMove">-20</e>
-			<f>ObitoRonin_Skill02_04.png</f>
-			<f>ObitoRonin_Skill02_05.png</f>
+			<f>ObitoRonin_Skill02_04</f>
+			<f>ObitoRonin_Skill02_05</f>
 			<e type="setMove">32</e>
-			<f>ObitoRonin_Skill02_06.png</f>
+			<f>ObitoRonin_Skill02_06</f>
 			<e type="setSound">Audio/ObitoRonin/skill02_counter.ogg</e>
-			<f>ObitoRonin_Skill02_07.png</f>
+			<f>ObitoRonin_Skill02_07</f>
 			<e type="setBullet">ObitoKamuiWave</e>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoRonin_Skill02_08.png</f>
-			<f>ObitoRonin_Skill02_09.png</f>
-			<f>ObitoRonin_Skill02_10.png</f>
+			<f>ObitoRonin_Skill02_08</f>
+			<f>ObitoRonin_Skill02_09</f>
+			<f>ObitoRonin_Skill02_10</f>
 		</frame>
 	</action>
 
@@ -178,29 +177,29 @@
 			<p type="attackValue">640</p>
 			<p type="attackRangeX">128</p>
 			<p type="attackRangeY">56</p>
-			<p type="coldDown">8</p>
+			<p type="cd">8</p>
 		</data>
 		<frame>
 			<e type="setShadow">1</e>
 			<e type="setSound">Audio/ObitoRonin/skill03_issen.ogg</e>
-			<f>ObitoRonin_Skill03_01.png</f>
+			<f>ObitoRonin_Skill03_01</f>
 			<e type="setSound">Audio/ObitoRonin/skill03_dash.ogg</e>
-			<f>ObitoRonin_Skill03_02.png</f>
+			<f>ObitoRonin_Skill03_02</f>
 			<e type="setMove">58</e>
-			<f>ObitoRonin_Skill03_03.png</f>
+			<f>ObitoRonin_Skill03_03</f>
 			<e type="setAttackBox">l_hit</e>
 			<e type="setMove">64</e>
-			<f>ObitoRonin_Skill03_04.png</f>
+			<f>ObitoRonin_Skill03_04</f>
 			<e type="setAttackBox">c_hit</e>
 			<e type="setMove">48</e>
-			<f>ObitoRonin_Skill03_05.png</f>
+			<f>ObitoRonin_Skill03_05</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoRonin_Skill03_06.png</f>
-			<f>ObitoRonin_Skill03_07.png</f>
+			<f>ObitoRonin_Skill03_06</f>
+			<f>ObitoRonin_Skill03_07</f>
 			<e type="setAttackBox">ac_hit</e>
-			<f>ObitoRonin_Skill03_08.png</f>
-			<f>ObitoRonin_Skill03_09.png</f>
-			<f>ObitoRonin_Skill03_10.png</f>
+			<f>ObitoRonin_Skill03_08</f>
+			<f>ObitoRonin_Skill03_09</f>
+			<f>ObitoRonin_Skill03_10</f>
 		</frame>
 	</action>
 
@@ -210,28 +209,28 @@
 			<p type="attackValue">1650</p>
 			<p type="attackRangeX">190</p>
 			<p type="attackRangeY">96</p>
-			<p type="coldDown">22</p>
+			<p type="cd">22</p>
 		</data>
 		<frame>
 			<e type="setCommand">setInvincible</e>
 			<e type="setOugis">10</e>
 			<e type="setSound">Audio/ObitoRonin/ougi_tenzan.ogg</e>
-			<f>ObitoRonin_Skill04_01.png</f>
+			<f>ObitoRonin_Skill04_01</f>
 			<e type="setMon">ObitoPurpleMoon</e>
-			<f>ObitoRonin_Skill04_02.png</f>
+			<f>ObitoRonin_Skill04_02</f>
 			<e type="setDelay">2</e>
-			<f>ObitoRonin_Skill04_03.png</f>
-			<f>ObitoRonin_Skill04_04.png</f>
+			<f>ObitoRonin_Skill04_03</f>
+			<f>ObitoRonin_Skill04_04</f>
 			<e type="setMove">52</e>
 			<e type="setShadow">1</e>
-			<f>ObitoRonin_Skill04_05.png</f>
+			<f>ObitoRonin_Skill04_05</f>
 			<e type="setAttackBox">f_hit</e>
-			<f>ObitoRonin_Skill04_06.png</f>
+			<f>ObitoRonin_Skill04_06</f>
 			<e type="setAttackBox">f_hit</e>
-			<f>ObitoRonin_Skill04_07.png</f>
-			<f>ObitoRonin_Skill04_08.png</f>
-			<f>ObitoRonin_Skill04_09.png</f>
-			<f>ObitoRonin_Skill04_10.png</f>
+			<f>ObitoRonin_Skill04_07</f>
+			<f>ObitoRonin_Skill04_08</f>
+			<f>ObitoRonin_Skill04_09</f>
+			<f>ObitoRonin_Skill04_10</f>
 		</frame>
 	</action>
 
@@ -241,37 +240,37 @@
 			<p type="attackValue">2800</p>
 			<p type="attackRangeX">280</p>
 			<p type="attackRangeY">140</p>
-			<p type="coldDown">35</p>
+			<p type="cd">35</p>
 		</data>
 		<frame>
 			<e type="setCommand">setInvincible</e>
 			<e type="setOugis">10</e>
 			<e type="setSound">Audio/ObitoRonin/ougi_tenchi.ogg</e>
-			<f>ObitoRonin_Skill05_01.png</f>
+			<f>ObitoRonin_Skill05_01</f>
 			<e type="setDelay">3</e>
-			<f>ObitoRonin_Skill05_02.png</f>
-			<f>ObitoRonin_Skill05_03.png</f>
+			<f>ObitoRonin_Skill05_02</f>
+			<f>ObitoRonin_Skill05_03</f>
 			<e type="setShadow">1</e>
 			<e type="setMove">48</e>
-			<f>ObitoRonin_Skill05_04.png</f>
+			<f>ObitoRonin_Skill05_04</f>
 			<e type="setMon">ObitoJudgementCut</e>
 			<e type="setDelay">-1</e>
-			<f>ObitoRonin_Skill05_05.png</f>
+			<f>ObitoRonin_Skill05_05</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoRonin_Skill05_06.png</f>
+			<f>ObitoRonin_Skill05_06</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoRonin_Skill05_07.png</f>
+			<f>ObitoRonin_Skill05_07</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoRonin_Skill05_08.png</f>
-			<f>ObitoRonin_Skill05_09.png</f>
+			<f>ObitoRonin_Skill05_08</f>
+			<f>ObitoRonin_Skill05_09</f>
 			<e type="setDelay">3</e>
-			<f>ObitoRonin_Skill05_10.png</f>
-			<f>ObitoRonin_Skill05_11.png</f>
+			<f>ObitoRonin_Skill05_10</f>
+			<f>ObitoRonin_Skill05_11</f>
 			<e type="setMon">ObitoDimensionShatter</e>
 			<e type="setAttackBox">f_hit</e>
-			<f>ObitoRonin_Skill05_12.png</f>
-			<f>ObitoRonin_Skill05_13.png</f>
-			<f>ObitoRonin_Skill05_14.png</f>
+			<f>ObitoRonin_Skill05_12</f>
+			<f>ObitoRonin_Skill05_13</f>
+			<f>ObitoRonin_Skill05_14</f>
 		</frame>
 	</action>
 
@@ -281,26 +280,25 @@
 			<p type="attackValue">480</p>
 			<p type="attackRangeX">105</p>
 			<p type="attackRangeY">62</p>
-			<p type="coldDown">3</p>
+			<p type="cd">3</p>
 		</data>
 		<frame>
 			<e type="setCommand">setInvincible</e>
 			<e type="setShadow">1</e>
 			<e type="setSound">Audio/ObitoRonin/skill01_blink.ogg</e>
-			<e type="setSkillEffect">skill06</e>
-			<f>ObitoRonin_Skill01_01.png</f>
+			<f>ObitoRonin_Skill01_01</f>
 			<e type="setDelay">-2</e>
-			<f>ObitoRonin_Skill01_02.png</f>
-			<f>ObitoRonin_Skill01_03.png</f>
-			<f>ObitoRonin_Skill01_05.png</f>
+			<f>ObitoRonin_Skill01_02</f>
+			<f>ObitoRonin_Skill01_03</f>
+			<f>ObitoRonin_Skill01_05</f>
 			<e type="setSound">Audio/ObitoRonin/skill01_jcut.ogg</e>
-			<f>ObitoRonin_Skill01_06.png</f>
+			<f>ObitoRonin_Skill01_06</f>
 			<e type="setMon">ObitoJudgementCut</e>
-			<f>ObitoRonin_Skill01_07.png</f>
+			<f>ObitoRonin_Skill01_07</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoRonin_Skill01_08.png</f>
+			<f>ObitoRonin_Skill01_08</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoRonin_Skill01_10.png</f>
+			<f>ObitoRonin_Skill01_10</f>
 		</frame>
 	</action>
 
@@ -310,28 +308,28 @@
 			<p type="attackValue">620</p>
 			<p type="attackRangeX">125</p>
 			<p type="attackRangeY">64</p>
-			<p type="coldDown">8</p>
+			<p type="cd">8</p>
 		</data>
 		<frame>
 			<e type="setCommand">setInvincible</e>
 			<e type="setSound">Audio/ObitoRonin/skill07_kamui.ogg</e>
 			<e type="setMon">ObitoKamuiVortex</e>
-			<f>ObitoRonin_Skill02_03.png</f>
-			<f>ObitoRonin_Skill02_04.png</f>
+			<f>ObitoRonin_Skill02_03</f>
+			<f>ObitoRonin_Skill02_04</f>
 			<e type="setShadow">1</e>
 			<e type="setSound">Audio/ObitoRonin/skill07_perfect.ogg</e>
-			<f>ObitoRonin_Skill02_05.png</f>
-			<f>ObitoRonin_Skill02_06.png</f>
+			<f>ObitoRonin_Skill02_05</f>
+			<f>ObitoRonin_Skill02_06</f>
 			<e type="setSound">Audio/ObitoRonin/drawn_atk2.ogg</e>
-			<f>ObitoRonin_Skill02_07.png</f>
+			<f>ObitoRonin_Skill02_07</f>
 			<e type="setBullet">ObitoKamuiWave</e>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoRonin_Skill02_08.png</f>
+			<f>ObitoRonin_Skill02_08</f>
 			<e type="setSound">Audio/ObitoRonin/drawn_atk3.ogg</e>
-			<f>ObitoRonin_Skill02_09.png</f>
+			<f>ObitoRonin_Skill02_09</f>
 			<e type="setBullet">ObitoKamuiWave</e>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoRonin_Skill02_10.png</f>
+			<f>ObitoRonin_Skill02_10</f>
 		</frame>
 	</action>
 
@@ -341,31 +339,31 @@
 			<p type="attackValue">760</p>
 			<p type="attackRangeX">142</p>
 			<p type="attackRangeY">60</p>
-			<p type="coldDown">7</p>
+			<p type="cd">7</p>
 		</data>
 		<frame>
 			<e type="setShadow">1</e>
 			<e type="setSound">Audio/ObitoRonin/skill08_battou.ogg</e>
-			<f>ObitoRonin_Skill03_01.png</f>
+			<f>ObitoRonin_Skill03_01</f>
 			<e type="setDelay">-2</e>
-			<f>ObitoRonin_Skill03_02.png</f>
+			<f>ObitoRonin_Skill03_02</f>
 			<e type="setMove">72</e>
-			<f>ObitoRonin_Skill03_03.png</f>
+			<f>ObitoRonin_Skill03_03</f>
 			<e type="setAttackBox">c_hit</e>
 			<e type="setMove">80</e>
 			<e type="setSound">Audio/ObitoRonin/skill08_rapid.ogg</e>
-			<f>ObitoRonin_Skill03_04.png</f>
+			<f>ObitoRonin_Skill03_04</f>
 			<e type="setAttackBox">c_hit</e>
 			<e type="setMove">68</e>
-			<f>ObitoRonin_Skill03_05.png</f>
+			<f>ObitoRonin_Skill03_05</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoRonin_Skill03_06.png</f>
-			<f>ObitoRonin_Skill03_07.png</f>
+			<f>ObitoRonin_Skill03_06</f>
+			<f>ObitoRonin_Skill03_07</f>
 			<e type="setAttackBox">ac_hit</e>
-			<f>ObitoRonin_Skill03_08.png</f>
+			<f>ObitoRonin_Skill03_08</f>
 			<e type="setMon">ObitoJudgementCut</e>
-			<f>ObitoRonin_Skill03_09.png</f>
-			<f>ObitoRonin_Skill03_10.png</f>
+			<f>ObitoRonin_Skill03_09</f>
+			<f>ObitoRonin_Skill03_10</f>
 		</frame>
 	</action>
 
@@ -375,25 +373,25 @@
 			<p type="attackValue">1950</p>
 			<p type="attackRangeX">210</p>
 			<p type="attackRangeY">105</p>
-			<p type="coldDown">20</p>
+			<p type="cd">20</p>
 		</data>
 		<frame>
 			<e type="setCommand">setInvincible</e>
 			<e type="setOugis">10</e>
 			<e type="setSound">Audio/ObitoRonin/ougi_ichitou.ogg</e>
-			<f>ObitoRonin_Skill04_01.png</f>
+			<f>ObitoRonin_Skill04_01</f>
 			<e type="setMon">ObitoPurpleMoon</e>
-			<f>ObitoRonin_Skill04_02.png</f>
-			<f>ObitoRonin_Skill04_04.png</f>
+			<f>ObitoRonin_Skill04_02</f>
+			<f>ObitoRonin_Skill04_04</f>
 			<e type="setShadow">1</e>
 			<e type="setMove">64</e>
-			<f>ObitoRonin_Skill04_05.png</f>
+			<f>ObitoRonin_Skill04_05</f>
 			<e type="setAttackBox">f_hit</e>
-			<f>ObitoRonin_Skill04_06.png</f>
+			<f>ObitoRonin_Skill04_06</f>
 			<e type="setAttackBox">f_hit</e>
-			<f>ObitoRonin_Skill04_07.png</f>
-			<f>ObitoRonin_Skill04_09.png</f>
-			<f>ObitoRonin_Skill04_10.png</f>
+			<f>ObitoRonin_Skill04_07</f>
+			<f>ObitoRonin_Skill04_09</f>
+			<f>ObitoRonin_Skill04_10</f>
 		</frame>
 	</action>
 
@@ -403,33 +401,33 @@
 			<p type="attackValue">3200</p>
 			<p type="attackRangeX">300</p>
 			<p type="attackRangeY">150</p>
-			<p type="coldDown">32</p>
+			<p type="cd">32</p>
 		</data>
 		<frame>
 			<e type="setCommand">setInvincible</e>
 			<e type="setOugis">10</e>
 			<e type="setShadow">1</e>
 			<e type="setSound">Audio/ObitoRonin/ougi_tenchi_ex.ogg</e>
-			<f>ObitoRonin_Skill05_01.png</f>
-			<f>ObitoRonin_Skill05_02.png</f>
-			<f>ObitoRonin_Skill05_03.png</f>
+			<f>ObitoRonin_Skill05_01</f>
+			<f>ObitoRonin_Skill05_02</f>
+			<f>ObitoRonin_Skill05_03</f>
 			<e type="setMove">56</e>
-			<f>ObitoRonin_Skill05_04.png</f>
+			<f>ObitoRonin_Skill05_04</f>
 			<e type="setMon">ObitoJudgementCut</e>
-			<f>ObitoRonin_Skill05_05.png</f>
+			<f>ObitoRonin_Skill05_05</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoRonin_Skill05_06.png</f>
+			<f>ObitoRonin_Skill05_06</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoRonin_Skill05_07.png</f>
+			<f>ObitoRonin_Skill05_07</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoRonin_Skill05_08.png</f>
-			<f>ObitoRonin_Skill05_09.png</f>
-			<f>ObitoRonin_Skill05_11.png</f>
+			<f>ObitoRonin_Skill05_08</f>
+			<f>ObitoRonin_Skill05_09</f>
+			<f>ObitoRonin_Skill05_11</f>
 			<e type="setMon">ObitoDimensionShatter</e>
 			<e type="setAttackBox">f_hit</e>
-			<f>ObitoRonin_Skill05_12.png</f>
-			<f>ObitoRonin_Skill05_13.png</f>
-			<f>ObitoRonin_Skill05_14.png</f>
+			<f>ObitoRonin_Skill05_12</f>
+			<f>ObitoRonin_Skill05_13</f>
+			<f>ObitoRonin_Skill05_14</f>
 		</frame>
 	</action>
 
@@ -439,16 +437,16 @@
 			<p type="attackValue">0</p>
 			<p type="attackRangeX">0</p>
 			<p type="attackRangeY">0</p>
-			<p type="coldDown">0</p>
+			<p type="cd">0</p>
 		</data>
 		<frame>
 			<e type="setDelay">-1</e>
-			<f>ObitoRonin_Walk_01.png</f>
-			<f>ObitoRonin_Walk_02.png</f>
-			<f>ObitoRonin_Walk_03.png</f>
-			<f>ObitoRonin_Walk_04.png</f>
-			<f>ObitoRonin_Walk_05.png</f>
-			<f>ObitoRonin_Walk_06.png</f>
+			<f>ObitoRonin_Walk_01</f>
+			<f>ObitoRonin_Walk_02</f>
+			<f>ObitoRonin_Walk_03</f>
+			<f>ObitoRonin_Walk_04</f>
+			<f>ObitoRonin_Walk_05</f>
+			<f>ObitoRonin_Walk_06</f>
 		</frame>
 	</action>
 
@@ -458,30 +456,30 @@
 			<p type="attackValue">175</p>
 			<p type="attackRangeX">84</p>
 			<p type="attackRangeY">54</p>
-			<p type="coldDown">0</p>
+			<p type="cd">0</p>
 		</data>
 		<frame>
 			<e type="setMove">16</e>
 			<e type="setSound">Audio/ObitoRonin/drawn_atk1.ogg</e>
-			<f>ObitoRonin_nAttack_13.png</f>
+			<f>ObitoRonin_nAttack_13</f>
 			<e type="setAttackBox">n_hit</e>
-			<f>ObitoRonin_nAttack_14.png</f>
+			<f>ObitoRonin_nAttack_14</f>
 			<e type="setMove">16</e>
 			<e type="setSound">Audio/ObitoRonin/voice_kakugo.ogg</e>
-			<f>ObitoRonin_nAttack_04.png</f>
+			<f>ObitoRonin_nAttack_04</f>
 			<e type="setAttackBox">l_hit</e>
-			<f>ObitoRonin_nAttack_05.png</f>
+			<f>ObitoRonin_nAttack_05</f>
 			<e type="setMove">18</e>
 			<e type="setSound">Audio/ObitoRonin/drawn_atk2.ogg</e>
-			<f>ObitoRonin_nAttack_15.png</f>
+			<f>ObitoRonin_nAttack_15</f>
 			<e type="setAttackBox">ac_hit</e>
-			<f>ObitoRonin_nAttack_16.png</f>
+			<f>ObitoRonin_nAttack_16</f>
 			<e type="setShadow">1</e>
 			<e type="setMove">22</e>
 			<e type="setSound">Audio/ObitoRonin/drawn_atk3.ogg</e>
-			<f>ObitoRonin_nAttack_17.png</f>
+			<f>ObitoRonin_nAttack_17</f>
 			<e type="setAttackBox">f_hit</e>
-			<f>ObitoRonin_nAttack_18.png</f>
+			<f>ObitoRonin_nAttack_18</f>
 		</frame>
 	</action>
 

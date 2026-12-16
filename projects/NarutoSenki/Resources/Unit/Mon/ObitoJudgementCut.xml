@@ -7,20 +7,20 @@
 			<p type="attackValue">460</p>
 			<p type="attackRangeX">145</p>
 			<p type="attackRangeY">76</p>
-			<p type="coldDown">0</p>
+			<p type="cd">0</p>
 		</data>
 		<frame>
-			<f>ObitoJudgementCut_01.png</f>
-			<f>ObitoJudgementCut_02.png</f>
+			<f>ObitoJudgementCut_01</f>
+			<f>ObitoJudgementCut_02</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoJudgementCut_03.png</f>
-			<f>ObitoJudgementCut_04.png</f>
+			<f>ObitoJudgementCut_03</f>
+			<f>ObitoJudgementCut_04</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoJudgementCut_05.png</f>
-			<f>ObitoJudgementCut_06.png</f>
-			<f>ObitoJudgementCut_07.png</f>
+			<f>ObitoJudgementCut_05</f>
+			<f>ObitoJudgementCut_06</f>
+			<f>ObitoJudgementCut_07</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoJudgementCut_08.png</f>
+			<f>ObitoJudgementCut_08</f>
 		</frame>
 	</action>
 

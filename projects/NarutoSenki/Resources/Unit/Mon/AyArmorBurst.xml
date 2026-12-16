@@ -7,18 +7,18 @@
 			<p type="attackValue">320</p>
 			<p type="attackRangeX">130</p>
 			<p type="attackRangeY">72</p>
-			<p type="coldDown">0</p>
+			<p type="cd">0</p>
 		</data>
 		<frame>
-			<f>AyArmorBurst_01.png</f>
-			<f>AyArmorBurst_02.png</f>
+			<f>AyArmorBurst_01</f>
+			<f>AyArmorBurst_02</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>AyArmorBurst_03.png</f>
+			<f>AyArmorBurst_03</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>AyArmorBurst_04.png</f>
-			<f>AyArmorBurst_05.png</f>
+			<f>AyArmorBurst_04</f>
+			<f>AyArmorBurst_05</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>AyArmorBurst_06.png</f>
+			<f>AyArmorBurst_06</f>
 		</frame>
 	</action>
 

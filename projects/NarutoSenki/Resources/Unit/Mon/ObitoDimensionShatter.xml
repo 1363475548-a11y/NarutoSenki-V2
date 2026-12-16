@@ -7,20 +7,20 @@
 			<p type="attackValue">1600</p>
 			<p type="attackRangeX">320</p>
 			<p type="attackRangeY">150</p>
-			<p type="coldDown">0</p>
+			<p type="cd">0</p>
 		</data>
 		<frame>
-			<f>ObitoDimensionShatter_01.png</f>
-			<f>ObitoDimensionShatter_02.png</f>
+			<f>ObitoDimensionShatter_01</f>
+			<f>ObitoDimensionShatter_02</f>
 			<e type="setAttackBox">f_hit</e>
-			<f>ObitoDimensionShatter_03.png</f>
-			<f>ObitoDimensionShatter_04.png</f>
+			<f>ObitoDimensionShatter_03</f>
+			<f>ObitoDimensionShatter_04</f>
 			<e type="setAttackBox">f_hit</e>
-			<f>ObitoDimensionShatter_05.png</f>
-			<f>ObitoDimensionShatter_06.png</f>
-			<f>ObitoDimensionShatter_07.png</f>
+			<f>ObitoDimensionShatter_05</f>
+			<f>ObitoDimensionShatter_06</f>
+			<f>ObitoDimensionShatter_07</f>
 			<e type="setAttackBox">f_hit</e>
-			<f>ObitoDimensionShatter_08.png</f>
+			<f>ObitoDimensionShatter_08</f>
 		</frame>
 	</action>
 

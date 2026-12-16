@@ -7,18 +7,18 @@
 			<p type="attackValue">320</p>
 			<p type="attackRangeX">120</p>
 			<p type="attackRangeY">64</p>
-			<p type="coldDown">0</p>
+			<p type="cd">0</p>
 		</data>
 		<frame>
-			<f>ObitoFlameArray_01.png</f>
-			<f>ObitoFlameArray_02.png</f>
+			<f>ObitoFlameArray_01</f>
+			<f>ObitoFlameArray_02</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoFlameArray_03.png</f>
+			<f>ObitoFlameArray_03</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoFlameArray_04.png</f>
-			<f>ObitoFlameArray_05.png</f>
+			<f>ObitoFlameArray_04</f>
+			<f>ObitoFlameArray_05</f>
 			<e type="setAttackBox">c_hit</e>
-			<f>ObitoFlameArray_06.png</f>
+			<f>ObitoFlameArray_06</f>
 		</frame>
 	</action>
 

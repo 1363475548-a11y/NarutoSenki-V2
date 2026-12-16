@@ -7,18 +7,18 @@
 			<p type="attackValue">980</p>
 			<p type="attackRangeX">220</p>
 			<p type="attackRangeY">110</p>
-			<p type="coldDown">0</p>
+			<p type="cd">0</p>
 		</data>
 		<frame>
-			<f>ObitoPurpleMoon_01.png</f>
-			<f>ObitoPurpleMoon_02.png</f>
+			<f>ObitoPurpleMoon_01</f>
+			<f>ObitoPurpleMoon_02</f>
 			<e type="setAttackBox">f_hit</e>
-			<f>ObitoPurpleMoon_03.png</f>
+			<f>ObitoPurpleMoon_03</f>
 			<e type="setAttackBox">f_hit</e>
-			<f>ObitoPurpleMoon_04.png</f>
-			<f>ObitoPurpleMoon_05.png</f>
+			<f>ObitoPurpleMoon_04</f>
+			<f>ObitoPurpleMoon_05</f>
 			<e type="setAttackBox">f_hit</e>
-			<f>ObitoPurpleMoon_06.png</f>
+			<f>ObitoPurpleMoon_06</f>
 		</frame>
 	</action>
 

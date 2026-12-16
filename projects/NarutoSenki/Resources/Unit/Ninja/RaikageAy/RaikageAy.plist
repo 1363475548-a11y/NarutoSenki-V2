@@ -4,7 +4,7 @@
 <dict>
     <key>frames</key>
     <dict>
-        <key>RaikageAy_AirHurt_01.png</key>
+        <key>RaikageAy_AirHurt_01</key>
         <dict>
             <key>frame</key>
             <string>{{3233,622},{161,168}}</string>
@@ -17,7 +17,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Dead_01.png</key>
+        <key>RaikageAy_Dead_01</key>
         <dict>
             <key>frame</key>
             <string>{{3258,424},{163,186}}</string>
@@ -30,7 +30,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Dead_02.png</key>
+        <key>RaikageAy_Dead_02</key>
         <dict>
             <key>frame</key>
             <string>{{4,810},{161,168}}</string>
@@ -43,7 +43,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Dead_03.png</key>
+        <key>RaikageAy_Dead_03</key>
         <dict>
             <key>frame</key>
             <string>{{334,810},{161,156}}</string>
@@ -56,7 +56,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Float_01.png</key>
+        <key>RaikageAy_Float_01</key>
         <dict>
             <key>frame</key>
             <string>{{3563,622},{161,168}}</string>
@@ -69,7 +69,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Hurt_01.png</key>
+        <key>RaikageAy_Hurt_01</key>
         <dict>
             <key>frame</key>
             <string>{{3091,424},{163,186}}</string>
@@ -82,7 +82,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Hurt_02.png</key>
+        <key>RaikageAy_Hurt_02</key>
         <dict>
             <key>frame</key>
             <string>{{3066,622},{163,181}}</string>
@@ -95,7 +95,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Idle_01.png</key>
+        <key>RaikageAy_Idle_01</key>
         <dict>
             <key>frame</key>
             <string>{{1198,222},{125,196}}</string>
@@ -108,7 +108,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Idle_02.png</key>
+        <key>RaikageAy_Idle_02</key>
         <dict>
             <key>frame</key>
             <string>{{3338,4},{125,199}}</string>
@@ -121,7 +121,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Idle_03.png</key>
+        <key>RaikageAy_Idle_03</key>
         <dict>
             <key>frame</key>
             <string>{{2534,4},{125,201}}</string>
@@ -134,7 +134,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Idle_04.png</key>
+        <key>RaikageAy_Idle_04</key>
         <dict>
             <key>frame</key>
             <string>{{794,222},{125,198}}</string>
@@ -147,7 +147,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_KnockDown_01.png</key>
+        <key>RaikageAy_KnockDown_01</key>
         <dict>
             <key>frame</key>
             <string>{{3398,622},{161,168}}</string>
@@ -160,7 +160,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_KnockDown_02.png</key>
+        <key>RaikageAy_KnockDown_02</key>
         <dict>
             <key>frame</key>
             <string>{{169,810},{161,159}}</string>
@@ -173,7 +173,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill01_01.png</key>
+        <key>RaikageAy_Skill01_01</key>
         <dict>
             <key>frame</key>
             <string>{{1628,622},{193,184}}</string>
@@ -186,7 +186,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill01_02.png</key>
+        <key>RaikageAy_Skill01_02</key>
         <dict>
             <key>frame</key>
             <string>{{3425,424},{237,184}}</string>
@@ -199,7 +199,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill01_03.png</key>
+        <key>RaikageAy_Skill01_03</key>
         <dict>
             <key>frame</key>
             <string>{{2131,424},{192,190}}</string>
@@ -212,7 +212,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill01_04.png</key>
+        <key>RaikageAy_Skill01_04</key>
         <dict>
             <key>frame</key>
             <string>{{889,4},{175,205}}</string>
@@ -225,7 +225,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill01_05.png</key>
+        <key>RaikageAy_Skill01_05</key>
         <dict>
             <key>frame</key>
             <string>{{2327,424},{175,190}}</string>
@@ -238,7 +238,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill01_06.png</key>
+        <key>RaikageAy_Skill01_06</key>
         <dict>
             <key>frame</key>
             <string>{{2356,622},{175,183}}</string>
@@ -251,7 +251,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill01_07.png</key>
+        <key>RaikageAy_Skill01_07</key>
         <dict>
             <key>frame</key>
             <string>{{207,622},{199,184}}</string>
@@ -264,7 +264,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill01_08.png</key>
+        <key>RaikageAy_Skill01_08</key>
         <dict>
             <key>frame</key>
             <string>{{410,622},{199,184}}</string>
@@ -277,7 +277,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill01_09.png</key>
+        <key>RaikageAy_Skill01_09</key>
         <dict>
             <key>frame</key>
             <string>{{2685,424},{199,188}}</string>
@@ -290,7 +290,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill01_10.png</key>
+        <key>RaikageAy_Skill01_10</key>
         <dict>
             <key>frame</key>
             <string>{{1456,222},{125,196}}</string>
@@ -303,7 +303,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill02_01.png</key>
+        <key>RaikageAy_Skill02_01</key>
         <dict>
             <key>frame</key>
             <string>{{1241,424},{123,192}}</string>
@@ -316,7 +316,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill02_02.png</key>
+        <key>RaikageAy_Skill02_02</key>
         <dict>
             <key>frame</key>
             <string>{{3347,222},{212,194}}</string>
@@ -329,7 +329,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill02_03.png</key>
+        <key>RaikageAy_Skill02_03</key>
         <dict>
             <key>frame</key>
             <string>{{3105,222},{238,194}}</string>
@@ -342,7 +342,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill02_04.png</key>
+        <key>RaikageAy_Skill02_04</key>
         <dict>
             <key>frame</key>
             <string>{{205,424},{196,194}}</string>
@@ -355,7 +355,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill02_05.png</key>
+        <key>RaikageAy_Skill02_05</key>
         <dict>
             <key>frame</key>
             <string>{{2319,4},{211,201}}</string>
@@ -368,7 +368,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill02_06.png</key>
+        <key>RaikageAy_Skill02_06</key>
         <dict>
             <key>frame</key>
             <string>{{1609,424},{193,191}}</string>
@@ -381,7 +381,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill02_07.png</key>
+        <key>RaikageAy_Skill02_07</key>
         <dict>
             <key>frame</key>
             <string>{{1368,424},{237,191}}</string>
@@ -394,7 +394,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill02_08.png</key>
+        <key>RaikageAy_Skill02_08</key>
         <dict>
             <key>frame</key>
             <string>{{613,622},{199,184}}</string>
@@ -407,7 +407,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill02_09.png</key>
+        <key>RaikageAy_Skill02_09</key>
         <dict>
             <key>frame</key>
             <string>{{1068,4},{145,204}}</string>
@@ -420,7 +420,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill02_10.png</key>
+        <key>RaikageAy_Skill02_10</key>
         <dict>
             <key>frame</key>
             <string>{{1585,222},{125,196}}</string>
@@ -433,7 +433,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill03_01.png</key>
+        <key>RaikageAy_Skill03_01</key>
         <dict>
             <key>frame</key>
             <string>{{1217,4},{145,204}}</string>
@@ -446,7 +446,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill03_02.png</key>
+        <key>RaikageAy_Skill03_02</key>
         <dict>
             <key>frame</key>
             <string>{{358,4},{157,208}}</string>
@@ -459,7 +459,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill03_03.png</key>
+        <key>RaikageAy_Skill03_03</key>
         <dict>
             <key>frame</key>
             <string>{{1366,4},{145,204}}</string>
@@ -472,7 +472,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill03_04.png</key>
+        <key>RaikageAy_Skill03_04</key>
         <dict>
             <key>frame</key>
             <string>{{4,222},{220,198}}</string>
@@ -485,7 +485,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill03_05.png</key>
+        <key>RaikageAy_Skill03_05</key>
         <dict>
             <key>frame</key>
             <string>{{438,222},{180,198}}</string>
@@ -498,7 +498,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill03_06.png</key>
+        <key>RaikageAy_Skill03_06</key>
         <dict>
             <key>frame</key>
             <string>{{3467,4},{226,198}}</string>
@@ -511,7 +511,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill03_07.png</key>
+        <key>RaikageAy_Skill03_07</key>
         <dict>
             <key>frame</key>
             <string>{{2583,222},{195,195}}</string>
@@ -524,7 +524,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill03_08.png</key>
+        <key>RaikageAy_Skill03_08</key>
         <dict>
             <key>frame</key>
             <string>{{1515,4},{145,204}}</string>
@@ -537,7 +537,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill03_09.png</key>
+        <key>RaikageAy_Skill03_09</key>
         <dict>
             <key>frame</key>
             <string>{{3130,4},{100,200}}</string>
@@ -550,7 +550,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill03_10.png</key>
+        <key>RaikageAy_Skill03_10</key>
         <dict>
             <key>frame</key>
             <string>{{1714,222},{125,196}}</string>
@@ -563,7 +563,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill04_01.png</key>
+        <key>RaikageAy_Skill04_01</key>
         <dict>
             <key>frame</key>
             <string>{{1664,4},{145,204}}</string>
@@ -576,7 +576,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill04_02.png</key>
+        <key>RaikageAy_Skill04_02</key>
         <dict>
             <key>frame</key>
             <string>{{189,4},{165,210}}</string>
@@ -589,7 +589,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill04_03.png</key>
+        <key>RaikageAy_Skill04_03</key>
         <dict>
             <key>frame</key>
             <string>{{1007,222},{187,196}}</string>
@@ -602,7 +602,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill04_04.png</key>
+        <key>RaikageAy_Skill04_04</key>
         <dict>
             <key>frame</key>
             <string>{{519,4},{187,206}}</string>
@@ -615,7 +615,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill04_05.png</key>
+        <key>RaikageAy_Skill04_05</key>
         <dict>
             <key>frame</key>
             <string>{{2776,4},{229,200}}</string>
@@ -628,7 +628,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill04_06.png</key>
+        <key>RaikageAy_Skill04_06</key>
         <dict>
             <key>frame</key>
             <string>{{816,622},{199,184}}</string>
@@ -641,7 +641,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill04_07.png</key>
+        <key>RaikageAy_Skill04_07</key>
         <dict>
             <key>frame</key>
             <string>{{1019,622},{199,184}}</string>
@@ -654,7 +654,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill04_08.png</key>
+        <key>RaikageAy_Skill04_08</key>
         <dict>
             <key>frame</key>
             <string>{{2888,424},{199,188}}</string>
@@ -667,7 +667,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill04_09.png</key>
+        <key>RaikageAy_Skill04_09</key>
         <dict>
             <key>frame</key>
             <string>{{1813,4},{145,204}}</string>
@@ -680,7 +680,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill04_10.png</key>
+        <key>RaikageAy_Skill04_10</key>
         <dict>
             <key>frame</key>
             <string>{{1843,222},{125,196}}</string>
@@ -693,7 +693,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill05_01.png</key>
+        <key>RaikageAy_Skill05_01</key>
         <dict>
             <key>frame</key>
             <string>{{1962,4},{145,204}}</string>
@@ -706,7 +706,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill05_02.png</key>
+        <key>RaikageAy_Skill05_02</key>
         <dict>
             <key>frame</key>
             <string>{{4,4},{181,214}}</string>
@@ -719,7 +719,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill05_03.png</key>
+        <key>RaikageAy_Skill05_03</key>
         <dict>
             <key>frame</key>
             <string>{{2101,222},{237,195}}</string>
@@ -732,7 +732,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill05_04.png</key>
+        <key>RaikageAy_Skill05_04</key>
         <dict>
             <key>frame</key>
             <string>{{2782,222},{195,195}}</string>
@@ -745,7 +745,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill05_05.png</key>
+        <key>RaikageAy_Skill05_05</key>
         <dict>
             <key>frame</key>
             <string>{{2342,222},{237,195}}</string>
@@ -758,7 +758,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill05_06.png</key>
+        <key>RaikageAy_Skill05_06</key>
         <dict>
             <key>frame</key>
             <string>{{2506,424},{175,190}}</string>
@@ -771,7 +771,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill05_07.png</key>
+        <key>RaikageAy_Skill05_07</key>
         <dict>
             <key>frame</key>
             <string>{{710,4},{175,206}}</string>
@@ -784,7 +784,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill05_08.png</key>
+        <key>RaikageAy_Skill05_08</key>
         <dict>
             <key>frame</key>
             <string>{{1222,622},{199,184}}</string>
@@ -797,7 +797,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill05_09.png</key>
+        <key>RaikageAy_Skill05_09</key>
         <dict>
             <key>frame</key>
             <string>{{1425,622},{199,184}}</string>
@@ -810,7 +810,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill05_10.png</key>
+        <key>RaikageAy_Skill05_10</key>
         <dict>
             <key>frame</key>
             <string>{{3234,4},{100,200}}</string>
@@ -823,7 +823,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill05_11.png</key>
+        <key>RaikageAy_Skill05_11</key>
         <dict>
             <key>frame</key>
             <string>{{3009,4},{117,200}}</string>
@@ -836,7 +836,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Skill05_12.png</key>
+        <key>RaikageAy_Skill05_12</key>
         <dict>
             <key>frame</key>
             <string>{{1972,222},{125,196}}</string>
@@ -849,7 +849,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Walk_01.png</key>
+        <key>RaikageAy_Walk_01</key>
         <dict>
             <key>frame</key>
             <string>{{2185,622},{167,184}}</string>
@@ -862,7 +862,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Walk_02.png</key>
+        <key>RaikageAy_Walk_02</key>
         <dict>
             <key>frame</key>
             <string>{{2535,622},{167,183}}</string>
@@ -875,7 +875,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Walk_03.png</key>
+        <key>RaikageAy_Walk_03</key>
         <dict>
             <key>frame</key>
             <string>{{1825,622},{176,184}}</string>
@@ -888,7 +888,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Walk_04.png</key>
+        <key>RaikageAy_Walk_04</key>
         <dict>
             <key>frame</key>
             <string>{{2706,622},{176,182}}</string>
@@ -901,7 +901,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Walk_05.png</key>
+        <key>RaikageAy_Walk_05</key>
         <dict>
             <key>frame</key>
             <string>{{2886,622},{176,181}}</string>
@@ -914,7 +914,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Walk_06.png</key>
+        <key>RaikageAy_Walk_06</key>
         <dict>
             <key>frame</key>
             <string>{{2005,622},{176,184}}</string>
@@ -927,7 +927,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Win_01.png</key>
+        <key>RaikageAy_Win_01</key>
         <dict>
             <key>frame</key>
             <string>{{923,222},{80,198}}</string>
@@ -940,7 +940,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Win_02.png</key>
+        <key>RaikageAy_Win_02</key>
         <dict>
             <key>frame</key>
             <string>{{2663,4},{109,201}}</string>
@@ -953,7 +953,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_Win_03.png</key>
+        <key>RaikageAy_Win_03</key>
         <dict>
             <key>frame</key>
             <string>{{2111,4},{80,203}}</string>
@@ -966,7 +966,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_nAttack_01.png</key>
+        <key>RaikageAy_nAttack_01</key>
         <dict>
             <key>frame</key>
             <string>{{1806,424},{125,191}}</string>
@@ -979,7 +979,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_nAttack_02.png</key>
+        <key>RaikageAy_nAttack_02</key>
         <dict>
             <key>frame</key>
             <string>{{405,424},{183,194}}</string>
@@ -992,7 +992,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_nAttack_03.png</key>
+        <key>RaikageAy_nAttack_03</key>
         <dict>
             <key>frame</key>
             <string>{{4,424},{197,194}}</string>
@@ -1005,7 +1005,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_nAttack_04.png</key>
+        <key>RaikageAy_nAttack_04</key>
         <dict>
             <key>frame</key>
             <string>{{622,222},{168,198}}</string>
@@ -1018,7 +1018,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_nAttack_05.png</key>
+        <key>RaikageAy_nAttack_05</key>
         <dict>
             <key>frame</key>
             <string>{{228,222},{206,198}}</string>
@@ -1031,7 +1031,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_nAttack_06.png</key>
+        <key>RaikageAy_nAttack_06</key>
         <dict>
             <key>frame</key>
             <string>{{1011,424},{226,192}}</string>
@@ -1044,7 +1044,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_nAttack_07.png</key>
+        <key>RaikageAy_nAttack_07</key>
         <dict>
             <key>frame</key>
             <string>{{765,424},{242,192}}</string>
@@ -1057,7 +1057,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_nAttack_08.png</key>
+        <key>RaikageAy_nAttack_08</key>
         <dict>
             <key>frame</key>
             <string>{{1935,424},{192,190}}</string>
@@ -1070,7 +1070,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_nAttack_09.png</key>
+        <key>RaikageAy_nAttack_09</key>
         <dict>
             <key>frame</key>
             <string>{{592,424},{169,194}}</string>
@@ -1083,7 +1083,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_nAttack_10.png</key>
+        <key>RaikageAy_nAttack_10</key>
         <dict>
             <key>frame</key>
             <string>{{3563,222},{202,194}}</string>
@@ -1096,7 +1096,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_nAttack_11.png</key>
+        <key>RaikageAy_nAttack_11</key>
         <dict>
             <key>frame</key>
             <string>{{2195,4},{120,202}}</string>
@@ -1109,7 +1109,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_nAttack_12.png</key>
+        <key>RaikageAy_nAttack_12</key>
         <dict>
             <key>frame</key>
             <string>{{2981,222},{120,195}}</string>
@@ -1122,7 +1122,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_nAttack_13.png</key>
+        <key>RaikageAy_nAttack_13</key>
         <dict>
             <key>frame</key>
             <string>{{4,622},{199,184}}</string>
@@ -1135,7 +1135,7 @@
             <key>sourceSize</key>
             <string>{280,230}</string>
         </dict>
-        <key>RaikageAy_nAttack_14.png</key>
+        <key>RaikageAy_nAttack_14</key>
         <dict>
             <key>frame</key>
             <string>{{1327,222},{125,196}}</string>
