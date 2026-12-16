@@ -2109,8 +2109,8 @@ void CharacterBase::setMove(int moveLength)
 			float curY = getPositionY();
 			float minX = 32.0f;
 			float maxX = (getGameLayer()->currentMap->getMapSize().width - 1) * getGameLayer()->currentMap->getTileSize().width;
-			float targetX = clampf(curX + dir.x * moveLength, minX, maxX);
-			float targetY = clampf(curY + dir.y * (moveLength * 0.55f), 24.0f, 192.0f);
+			float rawX = curX + dir.x * moveLength; float targetX = rawX < minX ? minX : (rawX > maxX ? maxX : rawX);
+			float rawY = curY + dir.y * (moveLength * 0.55f); float targetY = rawY < 24.0f ? 24.0f : (rawY > 192.0f ? 192.0f : rawY);
 			if (getName() == HeroEnum::ObitoRonin && getParent() && displayFrame())
 			{
 				auto ghost = Sprite::createWithSpriteFrame(displayFrame());
@@ -3951,7 +3951,7 @@ bool CharacterBase::checkHasMovement()
 
 void CharacterBase::idle()
 {
-	_lastMoveDirection = Vec2::ZERO;
+	_lastMoveDirection = Vec2(0, 0);
 	if (_state != State::IDLE && _state != State::DEAD)
 	{
 		_state = State::IDLE;
@@ -5281,4 +5281,5 @@ void CharacterBase::updateHpBar()
 	if (_hpBar)
 		_hpBar->loseHP(getHpPercent());
 }
+
 

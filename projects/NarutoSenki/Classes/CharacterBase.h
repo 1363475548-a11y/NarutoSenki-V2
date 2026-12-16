@@ -1,4 +1,4 @@
-#pragma once
+﻿#pragma once
 #include "Core/Utils/Parser.hpp"
 #include "Data/UnitData.h"
 #include "Effect.h"
@@ -88,7 +88,7 @@ public:
 	bool				_isOnlySkillLocked;
 	bool				_isInvincible;
 	bool				_isTaunt;
-	// Armor : 霸体
+	// Armor : 闇镐綋
 	bool				_isArmored;
 	bool				_isSuicide;
 
@@ -97,7 +97,7 @@ public:
 
 	Vec2				_markPoint;
 	Vec2				_startPoint; // NOTE: Only for Minano
-	Vec2				_lastMoveDirection = Vec2::ZERO;
+	Vec2				_lastMoveDirection = Vec2(0, 0);
 
 	bool				_isAI;
 	bool				_isControlled;
@@ -125,12 +125,12 @@ public:
 	int					gearCKRValue;
 	uint32_t			gearRecoverValue;
 
-	// 忍び：Kakuzu ability
+	// 蹇嶃伋锛欿akuzu ability
 	uint32_t			hearts;
 	// Gear02 ability
 	bool				isAttackGainCKR;
-	// 口寄せ：Bikyu ability
-	// 忍び：Guardian & Naruto-Rikutou & Naruto-Sage ability
+	// 鍙ｅ瘎銇涳細Bikyu ability
+	// 蹇嶃伋锛欸uardian & Naruto-Rikutou & Naruto-Sage ability
 	bool				hasArmorBroken;
 	// Gear ability
 	bool				hasArmor;
@@ -718,3 +718,4 @@ private:
 
 	bool _affectedByTower;
 };
+
