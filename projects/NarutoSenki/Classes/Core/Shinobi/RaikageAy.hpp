@@ -1,10 +1,11 @@
-﻿#pragma once
+#pragma once
 #include "Hero.hpp"
 
 /**
- * RaikageAy (鑹俱€屽洓浠ｇ洰闆峰奖銆?
- * 寮€婧愮増 Zx-Akito/NarutoSenki-V2 鐙珛鏂拌鑹? * - 闆烽亖涔嬮摖锛歋KILL3 婵€娲?15 绉掗浄閾犲己鍖栵紝绉婚€熸彁鍗囪嚦 295锛屽紑鍚?_isArmored 闇镐綋骞跺垏鎹?skill06~skill12
- * - 鏂瑰悜閿悓鍚戦珮閫熺獊杩涳細鐢?CharacterBase::setMove 缁撳悎 _lastMoveDirection 椹卞姩闆锋垜鐖嗗脊 / 闆疯檺姘村钩
+ * RaikageAy (艾「四代目雷影」)
+ * 开源版 Zx-Akito/NarutoSenki-V2 独立新角色
+ * - 雷遁之铠：SKILL3 激活 15 秒雷铠强化，移速提升至 295，开启 _isArmored 霸体并切换 skill06~skill12
+ * - 方向键同向高速突进：由 CharacterBase::setMove 结合 _lastMoveDirection 驱动雷我爆弹 / 雷虐水平
  */
 class RaikageAy : public Hero
 {
@@ -178,4 +179,3 @@ class RaikageAy : public Hero
 		_skillChangeBuffValue = 0;
 	}
 };
-

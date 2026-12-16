@@ -1,4 +1,4 @@
-﻿#include "CharacterBase.h"
+#include "CharacterBase.h"
 #include "Core/Provider.hpp"
 #include "HudLayer.h"
 #include "GameLayer.h"
@@ -4946,7 +4946,7 @@ bool CharacterBase::checkBase()
 	return false;
 }
 
-// [For AI] 琛€閲忓厖瓒冲悗锛屼娇AI鍓嶈繘
+// [For AI] 血量充足后，使AI前进
 void CharacterBase::stepOn()
 {
 	Vec2 moveDirection;
@@ -4959,7 +4959,8 @@ void CharacterBase::stepOn()
 	walk(moveDirection);
 }
 
-// [For AI] 浣緼I鎾ら€€锛屽彧鏈夋í鍚戠Щ鍔ㄦ柟鍚?bool CharacterBase::stepBack()
+// [For AI] 使AI撤退，只有横向移动方向
+bool CharacterBase::stepBack()
 {
 	if (_isControlled)
 		return false;
@@ -4982,7 +4983,7 @@ void CharacterBase::stepOn()
 	}
 }
 
-// [For AI] 浣緼I鎾ら€€
+// [For AI] 使AI撤退
 bool CharacterBase::stepBack2()
 {
 	if (_isControlled)
@@ -5069,7 +5070,7 @@ bool CharacterBase::stepBack2()
 	}
 }
 
-// [For AI] 妫€鏌ヨ鑹叉槸鍚﹂渶瑕佷娇鐢ㄣ€愭媺闈€戝洖琛€锛岃嫢琛€閲忎綆浜庣晫闄愶紝鍒欒繑鍥瀟rue
+// [For AI] 检查角色是否需要使用【拉面】回血，若血量低于界限，则返回true
 bool CharacterBase::checkRetri()
 {
 	if (_isCanItem1 && getCoin() >= 50)
@@ -5281,5 +5282,3 @@ void CharacterBase::updateHpBar()
 	if (_hpBar)
 		_hpBar->loseHP(getHpPercent());
 }
-
-
