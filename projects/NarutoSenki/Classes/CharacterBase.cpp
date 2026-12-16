@@ -1119,9 +1119,7 @@ FiniteTimeAction *CharacterBase::createAnimation(CCArray *ationArray, uint8_t fp
 				}
 				else if (key == "setShadow")
 				{
-					auto frame = spriteFrames.at(spriteFrames.size() - 1);
-					auto call = CallFunc::create(std::bind(&CharacterBase::setShadow, this, frame));
-					list.pushBack(call);
+					if (!spriteFrames.empty()) { auto frame = spriteFrames.at(spriteFrames.size() - 1); auto call = CallFunc::create(std::bind(&CharacterBase::setShadow, this, frame)); list.pushBack(call); }
 				}
 				else if (key == "setTransform")
 				{
