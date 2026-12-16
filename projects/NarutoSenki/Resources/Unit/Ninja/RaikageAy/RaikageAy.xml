@@ -114,7 +114,6 @@
 			<p type="cd">8</p>
 		</data>
 		<frame>
-			<e type="setShadow">1</e>
 			<e type="setSound">Audio/RaikageAy/skill01_liger.ogg</e>
 			<f>RaikageAy_Skill01_01</f>
 			<e type="setDelay">-1</e>
@@ -142,7 +141,6 @@
 			<p type="cd">7</p>
 		</data>
 		<frame>
-			<e type="setShadow">1</e>
 			<e type="setSound">Audio/RaikageAy/skill02_chop.ogg</e>
 			<f>RaikageAy_Skill02_01</f>
 			<f>RaikageAy_Skill02_02</f>
@@ -207,7 +205,6 @@
 			<e type="setMove">52</e>
 			<f>RaikageAy_Skill04_03</f>
 			<f>RaikageAy_Skill04_04</f>
-			<e type="setShadow">1</e>
 			<f>RaikageAy_Skill04_05</f>
 			<e type="setMon">AyThunderPillar</e>
 			<e type="setAttackBox">f_hit</e>
@@ -232,7 +229,6 @@
 		<frame>
 			<e type="setCommand">setInvincible</e>
 			<e type="setOugis">10</e>
-			<e type="setShadow">1</e>
 			<e type="setSound">Audio/RaikageAy/ougi_double_lariat.ogg</e>
 			<f>RaikageAy_Skill05_01</f>
 			<f>RaikageAy_Skill05_02</f>
@@ -265,7 +261,6 @@
 		</data>
 		<frame>
 			<e type="setCommand">setInvincible</e>
-			<e type="setShadow">1</e>
 			<e type="setSound">Audio/RaikageAy/skill06_liger_ex.ogg</e>
 			<f>RaikageAy_Skill01_01</f>
 			<e type="setDelay">-2</e>
@@ -291,7 +286,6 @@
 		</data>
 		<frame>
 			<e type="setCommand">setInvincible</e>
-			<e type="setShadow">1</e>
 			<e type="setSound">Audio/RaikageAy/skill07_chop_ex.ogg</e>
 			<f>RaikageAy_Skill02_05</f>
 			<e type="setDelay">-2</e>
@@ -317,7 +311,6 @@
 		</data>
 		<frame>
 			<e type="setCommand">setInvincible</e>
-			<e type="setShadow">1</e>
 			<e type="setSound">Audio/RaikageAy/skill03_armor.ogg</e>
 			<f>RaikageAy_Skill03_04</f>
 			<e type="setMove">78</e>
@@ -367,7 +360,6 @@
 		<frame>
 			<e type="setCommand">setInvincible</e>
 			<e type="setOugis">10</e>
-			<e type="setShadow">1</e>
 			<e type="setSound">Audio/RaikageAy/ougi_double_lariat.ogg</e>
 			<f>RaikageAy_Skill05_01</f>
 			<f>RaikageAy_Skill05_02</f>

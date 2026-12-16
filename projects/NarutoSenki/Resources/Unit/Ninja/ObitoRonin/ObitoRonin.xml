@@ -119,7 +119,6 @@
 		</data>
 		<frame>
 			<e type="setCommand">setInvincible</e>
-			<e type="setShadow">1</e>
 			<e type="setSound">Audio/ObitoRonin/skill01_blink.ogg</e>
 			<f>ObitoRonin_Skill01_01</f>
 			<e type="setDelay">-1</e>
@@ -180,7 +179,6 @@
 			<p type="cd">8</p>
 		</data>
 		<frame>
-			<e type="setShadow">1</e>
 			<e type="setSound">Audio/ObitoRonin/skill03_issen.ogg</e>
 			<f>ObitoRonin_Skill03_01</f>
 			<e type="setSound">Audio/ObitoRonin/skill03_dash.ogg</e>
@@ -222,7 +220,6 @@
 			<f>ObitoRonin_Skill04_03</f>
 			<f>ObitoRonin_Skill04_04</f>
 			<e type="setMove">52</e>
-			<e type="setShadow">1</e>
 			<f>ObitoRonin_Skill04_05</f>
 			<e type="setAttackBox">f_hit</e>
 			<f>ObitoRonin_Skill04_06</f>
@@ -250,7 +247,6 @@
 			<e type="setDelay">3</e>
 			<f>ObitoRonin_Skill05_02</f>
 			<f>ObitoRonin_Skill05_03</f>
-			<e type="setShadow">1</e>
 			<e type="setMove">48</e>
 			<f>ObitoRonin_Skill05_04</f>
 			<e type="setMon">ObitoJudgementCut</e>
@@ -284,7 +280,6 @@
 		</data>
 		<frame>
 			<e type="setCommand">setInvincible</e>
-			<e type="setShadow">1</e>
 			<e type="setSound">Audio/ObitoRonin/skill01_blink.ogg</e>
 			<f>ObitoRonin_Skill01_01</f>
 			<e type="setDelay">-2</e>
@@ -316,7 +311,6 @@
 			<e type="setMon">ObitoKamuiVortex</e>
 			<f>ObitoRonin_Skill02_03</f>
 			<f>ObitoRonin_Skill02_04</f>
-			<e type="setShadow">1</e>
 			<e type="setSound">Audio/ObitoRonin/skill07_perfect.ogg</e>
 			<f>ObitoRonin_Skill02_05</f>
 			<f>ObitoRonin_Skill02_06</f>
@@ -342,7 +336,6 @@
 			<p type="cd">7</p>
 		</data>
 		<frame>
-			<e type="setShadow">1</e>
 			<e type="setSound">Audio/ObitoRonin/skill08_battou.ogg</e>
 			<f>ObitoRonin_Skill03_01</f>
 			<e type="setDelay">-2</e>
@@ -383,7 +376,6 @@
 			<e type="setMon">ObitoPurpleMoon</e>
 			<f>ObitoRonin_Skill04_02</f>
 			<f>ObitoRonin_Skill04_04</f>
-			<e type="setShadow">1</e>
 			<e type="setMove">64</e>
 			<f>ObitoRonin_Skill04_05</f>
 			<e type="setAttackBox">f_hit</e>
@@ -406,7 +398,6 @@
 		<frame>
 			<e type="setCommand">setInvincible</e>
 			<e type="setOugis">10</e>
-			<e type="setShadow">1</e>
 			<e type="setSound">Audio/ObitoRonin/ougi_tenchi_ex.ogg</e>
 			<f>ObitoRonin_Skill05_01</f>
 			<f>ObitoRonin_Skill05_02</f>
@@ -474,7 +465,6 @@
 			<f>ObitoRonin_nAttack_15</f>
 			<e type="setAttackBox">ac_hit</e>
 			<f>ObitoRonin_nAttack_16</f>
-			<e type="setShadow">1</e>
 			<e type="setMove">22</e>
 			<e type="setSound">Audio/ObitoRonin/drawn_atk3.ogg</e>
 			<f>ObitoRonin_nAttack_17</f>
