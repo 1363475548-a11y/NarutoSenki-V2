@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit>
+
+	<action name="Idle">
+		<data>
+			<p type="attackType">aAttack</p>
+			<p type="attackValue">1600</p>
+			<p type="attackRangeX">320</p>
+			<p type="attackRangeY">150</p>
+			<p type="coldDown">0</p>
+		</data>
+		<frame>
+			<f>ObitoDimensionShatter_01.png</f>
+			<f>ObitoDimensionShatter_02.png</f>
+			<e type="setAttackBox">f_hit</e>
+			<f>ObitoDimensionShatter_03.png</f>
+			<f>ObitoDimensionShatter_04.png</f>
+			<e type="setAttackBox">f_hit</e>
+			<f>ObitoDimensionShatter_05.png</f>
+			<f>ObitoDimensionShatter_06.png</f>
+			<f>ObitoDimensionShatter_07.png</f>
+			<e type="setAttackBox">f_hit</e>
+			<f>ObitoDimensionShatter_08.png</f>
+		</frame>
+	</action>
+
+</unit>

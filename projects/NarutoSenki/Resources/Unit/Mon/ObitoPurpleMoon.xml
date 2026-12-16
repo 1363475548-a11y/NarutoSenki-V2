@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit>
+
+	<action name="Idle">
+		<data>
+			<p type="attackType">aAttack</p>
+			<p type="attackValue">980</p>
+			<p type="attackRangeX">220</p>
+			<p type="attackRangeY">110</p>
+			<p type="coldDown">0</p>
+		</data>
+		<frame>
+			<f>ObitoPurpleMoon_01.png</f>
+			<f>ObitoPurpleMoon_02.png</f>
+			<e type="setAttackBox">f_hit</e>
+			<f>ObitoPurpleMoon_03.png</f>
+			<e type="setAttackBox">f_hit</e>
+			<f>ObitoPurpleMoon_04.png</f>
+			<f>ObitoPurpleMoon_05.png</f>
+			<e type="setAttackBox">f_hit</e>
+			<f>ObitoPurpleMoon_06.png</f>
+		</frame>
+	</action>
+
+</unit>

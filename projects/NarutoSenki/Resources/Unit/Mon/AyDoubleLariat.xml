@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit>
+
+	<action name="Idle">
+		<data>
+			<p type="attackType">aAttack</p>
+			<p type="attackValue">1250</p>
+			<p type="attackRangeX">260</p>
+			<p type="attackRangeY">130</p>
+			<p type="coldDown">0</p>
+		</data>
+		<frame>
+			<f>AyDoubleLariat_01.png</f>
+			<f>AyDoubleLariat_02.png</f>
+			<e type="setAttackBox">f_hit</e>
+			<f>AyDoubleLariat_03.png</f>
+			<f>AyDoubleLariat_04.png</f>
+			<e type="setAttackBox">f_hit</e>
+			<f>AyDoubleLariat_05.png</f>
+			<f>AyDoubleLariat_06.png</f>
+			<f>AyDoubleLariat_07.png</f>
+			<e type="setAttackBox">f_hit</e>
+			<f>AyDoubleLariat_08.png</f>
+		</frame>
+	</action>
+
+</unit>

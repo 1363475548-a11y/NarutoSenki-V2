@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit>
+
+	<action name="Idle">
+		<data>
+			<p type="attackType">aAttack</p>
+			<p type="attackValue">460</p>
+			<p type="attackRangeX">150</p>
+			<p type="attackRangeY">75</p>
+			<p type="coldDown">0</p>
+		</data>
+		<frame>
+			<f>AyChopWave_01.png</f>
+			<f>AyChopWave_02.png</f>
+			<e type="setAttackBox">ac_hit</e>
+			<f>AyChopWave_03.png</f>
+			<e type="setAttackBox">ac_hit</e>
+			<f>AyChopWave_04.png</f>
+			<f>AyChopWave_05.png</f>
+			<e type="setAttackBox">ac_hit</e>
+			<f>AyChopWave_06.png</f>
+		</frame>
+	</action>
+
+</unit>
